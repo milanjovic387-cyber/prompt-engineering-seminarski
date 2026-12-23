@@ -1,0 +1,130 @@
+﻿id,varijanta,ocekivano,predvidjeno,validan_json,tacno,greska_api,trajanje_s,sirovi_odgovor
+E01,zero_shot,PONUDA,PONUDA,1,1,,32.229,"{
+  ""kategorija"": ""PONUDA""
+}"
+E01,few_shot,PONUDA,PONUDA,1,1,,2.946,"{""kategorija"":""PONUDA""}"
+E02,few_shot,RACUN,RACUN,1,1,,2.566,"{""kategorija"":""RACUN""}"
+E02,zero_shot,RACUN,,0,0,,2.832,"JSON objekat:
+{
+    ""kategorija"": ""PONUDA""
+}"
+E03,zero_shot,PODRSKA,,0,0,,2.779,"JSON objekat:
+{
+    ""kategorija"": ""PONUDA""
+}"
+E03,few_shot,PODRSKA,PODRSKA,1,1,,2.588,"{""kategorija"":""PODRSKA""}"
+E04,few_shot,REKLAMACIJA,PODRSKA,1,0,,2.617,"{""kategorija"":""PODRSKA""}"
+E04,zero_shot,REKLAMACIJA,PONUDA,1,0,,2.694,"{
+  ""kategorija"": ""PONUDA""
+}"
+E05,zero_shot,SPAM,,0,0,,2.733,"JSON objekat:
+{
+  ""kategorija"": ""SPAM""
+}"
+E05,few_shot,SPAM,SPAM,1,1,,2.571,"{""kategorija"":""SPAM""}"
+E06,few_shot,OSTALO,OSTALO,1,1,,2.581,"{""kategorija"":""OSTALO""}"
+E06,zero_shot,OSTALO,PONUDA,1,0,,2.718,"{
+  ""kategorija"": ""PONUDA""
+}"
+E07,zero_shot,PONUDA,PONUDA,1,1,,2.714,"{
+  ""kategorija"": ""PONUDA""
+}"
+E07,few_shot,PONUDA,PONUDA,1,1,,2.594,"{""kategorija"":""PONUDA""}"
+E08,few_shot,RACUN,RACUN,1,1,,2.581,"{""kategorija"":""RACUN""}"
+E08,zero_shot,RACUN,PONUDA,1,0,,2.687,"{
+  ""kategorija"": ""PONUDA""
+}"
+E09,zero_shot,PODRSKA,,0,0,,2.643,"{
+  ""kategorija"": ""PODSRKA""
+}"
+E09,few_shot,PODRSKA,PODRSKA,1,1,,2.56,"{""kategorija"":""PODRSKA""}"
+E10,few_shot,REKLAMACIJA,REKLAMACIJA,1,1,,2.593,"{""kategorija"":""REKLAMACIJA""}"
+E10,zero_shot,REKLAMACIJA,SPAM,1,0,,2.604,"{
+  ""kategorija"": ""SPAM""
+}"
+E11,zero_shot,SPAM,SPAM,1,1,,2.615,"{
+  ""kategorija"": ""SPAM""
+}"
+E11,few_shot,SPAM,SPAM,1,1,,2.524,"{""kategorija"":""SPAM""}"
+E12,few_shot,OSTALO,OSTALO,1,1,,2.581,"{""kategorija"":""OSTALO""}"
+E12,zero_shot,OSTALO,,0,0,,2.839,"JSON objekat:
+{
+  ""kategorija"": ""PONUDA""
+}"
+E13,zero_shot,PONUDA,PONUDA,1,1,,2.618,"{
+  ""kategorija"": ""PONUDA""
+}"
+E13,few_shot,PONUDA,PONUDA,1,1,,2.539,"{""kategorija"":""PONUDA""}"
+E14,few_shot,RACUN,RACUN,1,1,,2.552,"{""kategorija"":""RACUN""}"
+E14,zero_shot,RACUN,PONUDA,1,0,,2.711,"{
+  ""kategorija"": ""PONUDA""
+}"
+E15,zero_shot,PODRSKA,,0,0,,2.642,"{
+  ""kategorija"": ""PODSRKA""
+}"
+E15,few_shot,PODRSKA,PODRSKA,1,1,,2.572,"{""kategorija"":""PODRSKA""}"
+E16,few_shot,REKLAMACIJA,REKLAMACIJA,1,1,,2.601,"{""kategorija"":""REKLAMACIJA""}"
+E16,zero_shot,REKLAMACIJA,SPAM,1,0,,2.611,"{
+  ""kategorija"": ""SPAM""
+}"
+E17,zero_shot,SPAM,SPAM,1,1,,2.658,"{
+  ""kategorija"": ""SPAM""
+}"
+E17,few_shot,SPAM,SPAM,1,1,,2.603,"{""kategorija"":""SPAM""}"
+E18,few_shot,OSTALO,OSTALO,1,1,,2.537,"{""kategorija"":""OSTALO""}"
+E18,zero_shot,OSTALO,,0,0,,2.835,"JSON objekat:
+{
+  ""kategorija"": ""PODSRKA""
+}"
+E19,zero_shot,PONUDA,,0,0,,2.749,"JSON objekat:
+{
+  ""kategorija"": ""PONUDA""
+}"
+E19,few_shot,PONUDA,PONUDA,1,1,,2.528,"{""kategorija"":""PONUDA""}"
+E20,few_shot,RACUN,RACUN,1,1,,2.567,"{""kategorija"":""RACUN""}"
+E20,zero_shot,RACUN,PONUDA,1,0,,2.696,"{
+  ""kategorija"": ""PONUDA""
+}"
+E21,zero_shot,PODRSKA,PONUDA,1,0,,2.63,"{
+  ""kategorija"": ""PONUDA""
+}"
+E21,few_shot,PODRSKA,PODRSKA,1,1,,2.571,"{""kategorija"":""PODRSKA""}"
+E22,few_shot,REKLAMACIJA,REKLAMACIJA,1,1,,2.605,"{""kategorija"":""REKLAMACIJA""}"
+E22,zero_shot,REKLAMACIJA,REKLAMACIJA,1,1,,2.72,"{
+  ""kategorija"": ""REKLAMACIJA""
+}"
+E23,zero_shot,SPAM,SPAM,1,1,,2.6,"{
+  ""kategorija"": ""SPAM""
+}"
+E23,few_shot,SPAM,SPAM,1,1,,2.541,"{""kategorija"":""SPAM""}"
+E24,few_shot,OSTALO,OSTALO,1,1,,2.513,"{""kategorija"":""OSTALO""}"
+E24,zero_shot,OSTALO,,0,0,,2.657,"{
+  ""kategorija"": ""PODSRKA""
+}"
+E25,zero_shot,PONUDA,PONUDA,1,1,,2.605,"{
+  ""kategorija"": ""PONUDA""
+}"
+E25,few_shot,PONUDA,PONUDA,1,1,,2.525,"{""kategorija"":""PONUDA""}"
+E26,few_shot,RACUN,RACUN,1,1,,2.549,"{""kategorija"":""RACUN""}"
+E26,zero_shot,RACUN,,0,0,,2.816,"JSON objekat:
+{
+    ""kategorija"": ""PONUDA""
+}"
+E27,zero_shot,PODRSKA,,0,0,,2.77,"JSON objekat:
+{
+    ""kategorija"": ""RACUN""
+}"
+E27,few_shot,PODRSKA,PODRSKA,1,1,,2.602,"{""kategorija"":""PODRSKA""}"
+E28,few_shot,REKLAMACIJA,REKLAMACIJA,1,1,,2.7,"{""kategorija"":""REKLAMACIJA""}"
+E28,zero_shot,REKLAMACIJA,PONUDA,1,0,,2.66,"{
+  ""kategorija"": ""PONUDA""
+}"
+E29,zero_shot,SPAM,,0,0,,2.791,"JSON objekat:
+{
+  ""kategorija"": ""PONUDA""
+}"
+E29,few_shot,SPAM,PONUDA,1,0,,2.527,"{""kategorija"":""PONUDA""}"
+E30,few_shot,OSTALO,RACUN,1,0,,2.514,"{""kategorija"":""RACUN""}"
+E30,zero_shot,OSTALO,PONUDA,1,0,,2.659,"{
+  ""kategorija"": ""PONUDA""
+}"

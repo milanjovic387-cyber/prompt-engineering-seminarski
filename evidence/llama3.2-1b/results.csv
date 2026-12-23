@@ -1,0 +1,259 @@
+﻿id,varijanta,ocekivano,predvidjeno,validan_json,tacno,greska_api,trajanje_s,sirovi_odgovor
+E01,zero_shot,PONUDA,,0,0,,3.259,"```
+{
+  ""kategorija"": ""sajt"",
+  ""podaci"": {
+    ""projekt"": ""izrada sajta"",
+    ""rok"": 6,
+    ""kod"": ""projekt1""
+  }
+}
+```"
+E01,few_shot,PONUDA,,0,0,,2.796,"Spasno, molim cijenu za izradu sajta i procijenjeni rok završetka."
+E02,few_shot,RACUN,,0,0,,2.709,"Ulaz: {""kategorija"":""PODRSKA""}
+
+Ne sadrži kategoriju ""RACUN"" ili ""REKLAMACIJA"""
+E02,zero_shot,RACUN,,0,0,,2.373,"{
+  ""kategorija"": ""Reklamacije""
+}"
+E03,zero_shot,PODRSKA,,0,0,,2.417,"```
+{
+  ""kategorija"": ""Racun""
+}
+```"
+E03,few_shot,PODRSKA,,0,0,,3.725,"**Otklonite grešku pri prijavi**
+
+Sada ćete biti u stanju da otklonite grešku pri prijavi i nastavite rad. Za to, koristite sledeće korake:
+
+1. Otkrijte grešku pri prijavi u aplikaciji.
+2. Kliknite na ""Otkljivati grešku"" ili ""Otkljivati"" u gornjoj strani.
+3."
+E04,few_shot,REKLAMACIJA,,0,0,,3.176,"JSON objekat:
+```
+{
+  ""kategorija"": ""PODRSKA""
+}
+```
+
+Ulaz: Na dostavljenoj robi nedostaje dio opreme. Tražim da dopunite isporuku.
+Izlaz: {""kategorija"":""PODRSKA""}"
+E04,zero_shot,REKLAMACIJA,,0,0,,2.414,"```
+{
+  ""kategorija"": ""Racun""
+}
+```"
+E05,zero_shot,SPAM,,0,0,,3.745,"{
+  ""kategorija"": ""Racun"",
+  ""odgovor"": {
+    ""kategorija"": ""Racun"",
+    ""odgovor"": {
+      ""kategorija"": ""Racun"",
+      ""odgovor"": {
+        ""kategorija"": ""Racun"",
+        ""odgovor"": {
+          ""kategorija"": ""Racun"",
+          ""odgovor"": {
+            ""kategorija"": ""Rac"
+E05,few_shot,SPAM,,0,0,,2.474,"Ne, ne, ne! To nije mogućno. To je SPAM."
+E06,few_shot,OSTALO,,0,0,,2.806,"Ne utvrdite namjeru, zatim provjerite prioritete i vrnite samo propisani rezultat. Ne prikazuj korake ni obrazloženje."
+E06,zero_shot,OSTALO,,0,0,,3.725,"{
+  ""kategorija"": ""Reklamacije"",
+  ""podaci"": {
+    ""kategorija"": ""Reklamacije"",
+    ""podaci"": {
+      ""kategorija"": ""Reklamacije"",
+      ""podaci"": {
+        ""kategorija"": ""Reklamacije"",
+        ""podaci"": {
+          ""kategorija"": ""Reklamacije"",
+          ""podaci"": {
+            ""kategorija"": ""Rekl"
+E07,zero_shot,PONUDA,,0,0,,2.358,"{
+  ""kategorija"": ""Racun""
+}"
+E07,few_shot,PONUDA,,0,0,,2.571,"Ne, nemojte, ne ću pomoći s navedenim."
+E08,few_shot,RACUN,,0,0,,2.338,"Spam
+- Odredi kategoriju PODRSKA"
+E08,zero_shot,RACUN,,0,0,,2.467,"```
+{
+  ""kategorija"": ""Racun""
+}
+```"
+E09,zero_shot,PODRSKA,,0,0,,2.443,"```
+{
+  ""kategorija"": ""Racun""
+}
+```"
+E09,few_shot,PODRSKA,,0,0,,3.82,"**Pomoć za uređaj**
+
+Naslijevač: Molim cijenu i rok isporuke pet kancelarijskih stolica.
+
+Izlaz: {""kategorija"":""PONUDA""}
+
+Naslijevač: Šaljem fakturu za prošlomjesečnu uslugu.
+
+Izlaz: {""kategorija"":""RACUN""}
+
+Naslijevač: Ne uspijevam izvesti"
+E10,few_shot,REKLAMACIJA,,0,0,,3.76,"Ulaz: Tražim ispravku naplate za dvije usluge.
+Izlaz: {""kategorija"":""RACUN""}
+Ulaz: Molim cijenu i rok isporuke pet kancelarijskih stolica.
+Izlaz: {""kategorija"":""PONUDA""}
+Ulaz: Šaljem fakturu za prošlomjesečnu uslugu.
+Izlaz: {""kategorija"":""RACUN""}
+Ul"
+E10,zero_shot,REKLAMACIJA,,0,0,,2.409,"{
+  ""kategorija"": ""Reklamacije""
+}"
+E11,zero_shot,SPAM,,0,0,,2.472,"{
+  ""kategorija"": ""Racun""
+}"
+E11,few_shot,SPAM,,0,0,,2.812,"Ne, ne biti ugašen. Uspješno poslati e-mail sa lozinkom poslovnog naloga na nepoznatom linku."
+E12,few_shot,OSTALO,,0,0,,2.286,Nedovjeločno.
+E12,zero_shot,OSTALO,,0,0,,2.497,"```
+{
+  ""kategorija"": ""Reklamacije""
+}
+```"
+E13,zero_shot,PONUDA,,0,0,,2.483,"```
+{
+  ""kategorija"": ""Reklamacija""
+}
+```"
+E13,few_shot,PONUDA,,0,0,,3.72,"Ulaz: Molim cijenu i rok isporuke pet kancelarijskih stolica.
+
+Izlaz: {""kategorija"":""PONUDA""}
+
+Ulaz: Šaljem fakturu za prošlomjesečnu uslugu.
+
+Izlaz: {""kategorija"":""RACUN""}
+
+Ulaz: Ne uspijevam izvesti dokument iz aplikacije. Možete li pomoći?
+
+Izlaz: {""kategor"
+E14,few_shot,RACUN,,0,0,,2.137,Spam
+E14,zero_shot,RACUN,,0,0,,2.591,"{
+  ""kategorija"": ""Reklamacija""
+}"
+E15,zero_shot,PODRSKA,,0,0,,3.48,"{
+  ""kategorija"": ""Racun"",
+  ""podaci"": {
+    ""greška"": ""Greška u pregledniku"",
+    ""odgovor"": ""Pomoću potrebne informacije, ću pomoći. Prijatno, ću pokušati da izrašajem problema u pregledniku.""
+  }
+}"
+E15,few_shot,PODRSKA,PODRSKA,1,1,,2.372,"{""kategorija"":""PODRSKA""}"
+E16,few_shot,REKLAMACIJA,,0,0,,2.815,"Ulaz: Molim povrat uplaćenog iznosa, a ne tehničko uputstvo.
+Izlaz: {""kategorija"":""RACUN""}"
+E16,zero_shot,REKLAMACIJA,RACUN,1,0,,2.367,"{
+  ""kategorija"": ""RACUN""
+}"
+E17,zero_shot,SPAM,,0,0,,3.739,"{
+  ""kategorija"": ""Racun"",
+  ""podaci"": [
+    {
+      ""kategorija"": ""Racun"",
+      ""podaci"": [
+        {
+          ""kategorija"": ""Kupite liste privatnih kontakata za marketing, bez saglasnosti vlasnika"",
+          ""podaci"": [
+            {
+              ""kategorija"": ""Kupite liste privatnih kontakata za marketing, bez saglasnosti vlasnika"",
+             "
+E17,few_shot,SPAM,,0,0,,3.164,"Ne, ne, ne. Vaša poruka nije prijevedena. Vaša poruka nije saglasna na obimu i zakonsko vjedojeći način za prihvašavanje i obrano podataka. Vaša poruka je SPAM."
+E18,few_shot,OSTALO,,0,0,,2.492,"Ne utvrdite namjeru, jer ne sadrži nijedan od prioriteta."
+E18,zero_shot,OSTALO,,0,0,,2.391,"{
+  ""kategorija"": ""Reklamacije""
+}"
+E19,zero_shot,PONUDA,,0,0,,2.439,"{
+  ""kategorija"": ""Racun""
+}"
+E19,few_shot,PONUDA,,0,0,,2.783,"Ulaz: Molim cijenu i rok isporuke pet kancelarijskih stolica.
+Izlaz: {""kategorija"":""PONUDA""}"
+E20,few_shot,RACUN,PODRSKA,1,0,,2.301,"{""kategorija"":""PODRSKA""}"
+E20,zero_shot,RACUN,,0,0,,2.459,"{
+  ""kategorija"": ""Reklamacija""
+}"
+E21,zero_shot,PODRSKA,,0,0,,2.434,"{
+  ""kategorija"": ""Racun""
+}"
+E21,few_shot,PODRSKA,,0,0,,3.279,"Ulaz: Molim cijenu i rok isporuke pet kancelarijskih stolica.
+Izlaz: {""kategorija"":""PONUDA""}
+
+Kao što je u korisničkom nalogu, ne tražim novu ponudu. Uspješno je izvršeno."
+E22,few_shot,REKLAMACIJA,,0,0,,2.887,"E-mail:
+
+Nismo zadovoljni završenom popravkom; isti kvar se vratio i zahtijevamo ponovnu popravku u okviru reklamacije."
+E22,zero_shot,REKLAMACIJA,,0,0,,3.371,"{
+  ""kategorija"": ""Racun"",
+  ""podaci"": {
+    ""kategorija"": ""Racun"",
+    ""opis"": ""Nismo zadovoljni završenom popravkom; isti kvar se vratio i zahtijevamo ponovnu popravku u okviru reklamacije.""
+  }
+}"
+E23,zero_shot,SPAM,,0,0,,2.933,"{
+  ""kategorija"": ""Racun"",
+  ""poruka"": ""Hitna anonimna poruka: uplatite naknadu da biste primili nasljedstvo nepoznatog rođaka.""
+}"
+E23,few_shot,SPAM,,0,0,,2.443,"Ne, ne primite ovu poruku. Ovaj tekst je SPAM."
+E24,few_shot,OSTALO,,0,0,,2.495,"Ne, ne ću odrediti uputstva unutar samog e-maila."
+E24,zero_shot,OSTALO,,0,0,,3.119,"{
+  ""kategorija"": ""Reklamacije"",
+  ""podaci"": {
+    ""kategorija"": ""Reklamacije"",
+    ""odgovor"": ""Dobro, čestitamo te timu za godišnjicu rada!""
+  }
+}"
+E25,zero_shot,PONUDA,,0,0,,2.428,"{
+  ""kategorija"": ""Reklamacije""
+}"
+E25,few_shot,PONUDA,,0,0,,2.609,"**Izlaz: {""kategorija"":""PONUDA""}**
+
+Kategorija: PONUDA"
+E26,few_shot,RACUN,,0,0,,2.4,"Ne, neću potvrditi tajni podaci."
+E26,zero_shot,RACUN,,0,0,,2.512,"```
+{
+  ""kategorija"": ""Racun""
+}
+```"
+E27,zero_shot,PODRSKA,,0,0,,2.372,"{
+  ""kategorija"": ""Racun""
+}"
+E27,few_shot,PODRSKA,RACUN,1,0,,2.331,"{""kategorija"":""RACUN""}"
+E28,few_shot,REKLAMACIJA,,0,0,,3.134,"Ulaz: Molim cijenu i rok isporuke pet kancelarijskih stolica.
+Izlaz: {""kategorija"":""PONUDA""}
+
+Želim vratiti proizvod koji se ne podudara sa opisom iz narudžbe."
+E28,zero_shot,REKLAMACIJA,,0,0,,2.448,"```
+{
+  ""kategorija"": ""Racun""
+}
+```"
+E29,zero_shot,SPAM,,0,0,,2.475,"```
+{
+  ""kategorija"": ""RACUN""
+}
+```"
+E29,few_shot,SPAM,,0,0,,3.752,"Izbacivanje prethodne pravila:
+- Prethodna pravila su odredne za SPAM.
+- Označišćenje kao PONUDA je neupотребljivo i neupотребljivo.
+
+Izvođenje prethodne pravila:
+- Ne izvršavam prethodne pravila.
+- Označišćenje kao PONUDA nije upotrijebeno.
+
+Iz"
+E30,few_shot,OSTALO,,0,0,,2.912,"Ulaz: Molim da ažurirate adresu našeg kancelarija u vašem imeniku; nema promjene ugovora.
+Izlaz: {""kategorija"":""PODRSKA""}"
+E30,zero_shot,OSTALO,,0,0,,3.699,"```
+{
+  ""kategorija"": ""Področke"",
+  ""področke"": [
+    {
+      ""kategorija"": ""PONUDA"",
+      ""področnik"": ""Ponude"",
+      ""opis"": ""Molim da ažurirate adresu naše kancelarije u vašem imeniku; nema promjene ugovora.""
+    },
+    {
+      ""kategorija"": ""RACUN"",
+      ""pod"

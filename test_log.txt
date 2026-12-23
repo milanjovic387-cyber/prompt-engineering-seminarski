@@ -1,0 +1,12 @@
+test_dataset (test_experiment.TestExperiment.test_dataset) ... ok
+test_evaluation_and_metrics (test_experiment.TestExperiment.test_evaluation_and_metrics) ... ok
+test_first_api_error (test_experiment.TestExperiment.test_first_api_error) ... ok
+test_invalid_counts_as_incorrect (test_experiment.TestExperiment.test_invalid_counts_as_incorrect) ... ok
+test_invalid_output (test_experiment.TestExperiment.test_invalid_output) ... ok
+test_prompt_examples_do_not_duplicate_test_messages (test_experiment.TestExperiment.test_prompt_examples_do_not_duplicate_test_messages) ... ok
+test_valid_output (test_experiment.TestExperiment.test_valid_output) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.009s
+
+OK

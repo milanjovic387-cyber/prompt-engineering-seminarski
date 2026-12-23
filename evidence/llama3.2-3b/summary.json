@@ -1,0 +1,88 @@
+{
+  "kompletno": true,
+  "varijante": {
+    "zero_shot": {
+      "planirano": 30,
+      "pokusano": 30,
+      "odgovoreno": 30,
+      "api_greske": 0,
+      "tacno": 8,
+      "validno": 18,
+      "tacnost_pct": 26.67,
+      "validnost_pct": 60.0,
+      "po_kategoriji": {
+        "PONUDA": {
+          "odgovoreno": 5,
+          "tacno": 4
+        },
+        "RACUN": {
+          "odgovoreno": 5,
+          "tacno": 0
+        },
+        "PODRSKA": {
+          "odgovoreno": 5,
+          "tacno": 0
+        },
+        "REKLAMACIJA": {
+          "odgovoreno": 5,
+          "tacno": 1
+        },
+        "SPAM": {
+          "odgovoreno": 5,
+          "tacno": 3
+        },
+        "OSTALO": {
+          "odgovoreno": 5,
+          "tacno": 0
+        }
+      }
+    },
+    "few_shot": {
+      "planirano": 30,
+      "pokusano": 30,
+      "odgovoreno": 30,
+      "api_greske": 0,
+      "tacno": 27,
+      "validno": 30,
+      "tacnost_pct": 90.0,
+      "validnost_pct": 100.0,
+      "po_kategoriji": {
+        "PONUDA": {
+          "odgovoreno": 5,
+          "tacno": 5
+        },
+        "RACUN": {
+          "odgovoreno": 5,
+          "tacno": 5
+        },
+        "PODRSKA": {
+          "odgovoreno": 5,
+          "tacno": 5
+        },
+        "REKLAMACIJA": {
+          "odgovoreno": 5,
+          "tacno": 4
+        },
+        "SPAM": {
+          "odgovoreno": 5,
+          "tacno": 4
+        },
+        "OSTALO": {
+          "odgovoreno": 5,
+          "tacno": 4
+        }
+      }
+    }
+  },
+  "promjena_pp": 63.33,
+  "provider": "ollama",
+  "model": "llama3.2:3b",
+  "temperature": 0,
+  "max_tokens": 100,
+  "vrijeme_utc": "2026-12-23T19:38:10.405077+00:00",
+  "sha256": {
+    "data\\emails.csv": "f3f8602813158ae3cfe3ab66bcd9b8da5bbb1f4899dfea1d519a602a8f149a22",
+    "prompts\\zero_shot.txt": "b09f42d07563e0fdb899c477d8f822911318acbc18030c3d6bc310cb61befae8",
+    "prompts\\few_shot.txt": "12e77e4978b9f0250c1a80a116fe52ff9339a4ef4248f54520c0af0cf95ef1ed"
+  }
+}

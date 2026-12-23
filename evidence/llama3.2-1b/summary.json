@@ -1,0 +1,88 @@
+{
+  "kompletno": true,
+  "varijante": {
+    "zero_shot": {
+      "planirano": 30,
+      "pokusano": 30,
+      "odgovoreno": 30,
+      "api_greske": 0,
+      "tacno": 0,
+      "validno": 1,
+      "tacnost_pct": 0.0,
+      "validnost_pct": 3.33,
+      "po_kategoriji": {
+        "PONUDA": {
+          "odgovoreno": 5,
+          "tacno": 0
+        },
+        "RACUN": {
+          "odgovoreno": 5,
+          "tacno": 0
+        },
+        "PODRSKA": {
+          "odgovoreno": 5,
+          "tacno": 0
+        },
+        "REKLAMACIJA": {
+          "odgovoreno": 5,
+          "tacno": 0
+        },
+        "SPAM": {
+          "odgovoreno": 5,
+          "tacno": 0
+        },
+        "OSTALO": {
+          "odgovoreno": 5,
+          "tacno": 0
+        }
+      }
+    },
+    "few_shot": {
+      "planirano": 30,
+      "pokusano": 30,
+      "odgovoreno": 30,
+      "api_greske": 0,
+      "tacno": 1,
+      "validno": 3,
+      "tacnost_pct": 3.33,
+      "validnost_pct": 10.0,
+      "po_kategoriji": {
+        "PONUDA": {
+          "odgovoreno": 5,
+          "tacno": 0
+        },
+        "RACUN": {
+          "odgovoreno": 5,
+          "tacno": 0
+        },
+        "PODRSKA": {
+          "odgovoreno": 5,
+          "tacno": 1
+        },
+        "REKLAMACIJA": {
+          "odgovoreno": 5,
+          "tacno": 0
+        },
+        "SPAM": {
+          "odgovoreno": 5,
+          "tacno": 0
+        },
+        "OSTALO": {
+          "odgovoreno": 5,
+          "tacno": 0
+        }
+      }
+    }
+  },
+  "promjena_pp": 3.33,
+  "provider": "ollama",
+  "model": "llama3.2:1b",
+  "temperature": 0,
+  "max_tokens": 100,
+  "vrijeme_utc": "2026-12-23T19:31:29.905184+00:00",
+  "sha256": {
+    "data\\emails.csv": "f3f8602813158ae3cfe3ab66bcd9b8da5bbb1f4899dfea1d519a602a8f149a22",
+    "prompts\\zero_shot.txt": "b09f42d07563e0fdb899c477d8f822911318acbc18030c3d6bc310cb61befae8",
+    "prompts\\few_shot.txt": "12e77e4978b9f0250c1a80a116fe52ff9339a4ef4248f54520c0af0cf95ef1ed"
+  }
+}
